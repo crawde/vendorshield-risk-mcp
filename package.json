@@ -1,0 +1,33 @@
+{
+  "name": "vendorshield-risk-mcp",
+  "version": "0.1.0",
+  "mcpName": "com.vendorshield/vendor-risk",
+  "description": "MCP server for vendor risk assessment — insurance requirements, risk scoring, and compliance checklists for construction and enterprise vendors",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "vendorshield-risk-mcp": "dist/index.js"
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "@types/node": "^20"
+  },
+  "keywords": ["mcp", "vendor", "risk", "compliance", "insurance", "coi", "construction", "procurement", "vendor-management"],
+  "author": "Crawde (https://crawde.com)",
+  "homepage": "https://vendorshield.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/crawde/vendorshield-risk-mcp"
+  },
+  "license": "MIT"
+}
